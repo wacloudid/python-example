@@ -1,7 +1,7 @@
 # Contoh Kode Python untuk WACloud API
 
 <div align="center">
-  <img src="../../landing-page/logo-wacloud.png" alt="WACloud Logo" width="200">
+  <img src="../logo.png" alt="WACloud Logo" width="200">
 </div>
 
 Koleksi contoh kode Python untuk mengintegrasikan WACloud API ke aplikasi Anda.
